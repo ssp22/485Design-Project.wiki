@@ -34,10 +34,14 @@ This provides a total difference of $0.62/128 fl.oz of beer. However, a more acc
 
 ![image](https://user-images.githubusercontent.com/45275520/75318843-3e8f5500-5820-11ea-9382-092f6d02411e.png)
 
+
 This, however, does not account for capital costs, which will significantly bring down the profit margin
-[1] https://web.wpi.edu/Pubs/E-project/Available/E-project-042219-161319/unrestricted/MQP_Paper.pdf
-[2] https://www.sciencedirect.com/science/article/pii/S0963996915301071
-[3] "Don’t Gamble with Physical Properties for simulations"
-[4] https://www.sciencedirect.com/science/article/pii/S0376738812004255
-[5] ALshrhri et al (shown in code tab)
-[6] https://www.huffpost.com/entry/craft-beer-expensive-cost_n_5670015
+
+## References
+
+[1] https://web.wpi.edu/Pubs/E-project/Available/E-project-042219-161319/unrestricted/MQP_Paper.pdf <br>
+[2] https://www.sciencedirect.com/science/article/pii/S0963996915301071 <br>
+[3] "Don’t Gamble with Physical Properties for simulations" <br>
+[4] https://www.sciencedirect.com/science/article/pii/S0376738812004255 <br>
+[5] ALshrhri et al (shown in code tab) <br>
+[6] https://www.huffpost.com/entry/craft-beer-expensive-cost_n_5670015 <br>
