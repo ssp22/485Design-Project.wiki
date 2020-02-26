@@ -1,7 +1,10 @@
-#Abstract <br>
+# Abstract <br>
 Non-alcoholic beer can be produced from beer using Membrane reverse osmosis (RO). First, the beer goes through a pre-concentration step to reduce the volume of the feed beer where the beer is passed through membrane modules. Then there is a diafiltration step where the alcohol is washed out, further reducing the alcohol content in the beer. The beer can also be adjusted further by adding water to achieve the desired alcohol content. Next, CO2 levels and hop extract levels are adjusted to give the beer it's characteristic flavor. In this paper we will examine ways to simulate the process using HYSYS software such as ASPEN and use design heuristics to determine the appropriate equipment. Next an economic analysis will be used to estimate design costs. 
 
-# Initial information gathered about the process method <br>
+# Block flow diagram
+![image](https://user-images.githubusercontent.com/45275520/75319938-70092000-5822-11ea-98e5-2e5467eab5c4.png)
+
+# Process method <br>
 
 According to several sources, modelling the de-alcoholization of beer is especially tricky using HYSYS software. The analytical methods used in papers that we have found include 
 	• Wilson-2 (adjusted by Iglesias et. Al)
@@ -9,7 +12,7 @@ According to several sources, modelling the de-alcoholization of beer is especia
 From the flowchart used in fig 1 of the aspen user manual "Don’t Gamble with Physical Properties for simulations", we determined that most components used in our system (alcohol/water) were polar components. Ethanol is a weak electrolyte, however beer overall contains sodium - a strong electrolyte. . Further separation of these components could be achieved using a distillation process to remove excess ethanol from the process. We decided to use an NRTL method to model our beer separation process
 We leaned towards using UNIQUAC because it is a variant of the Wilson method that takes into account partial miscibility and differently sized particles
 
-Initial Kinetic Data within the process:
+# ASPEN Plan
 
 Our process has no reactor, however it has a membrane osmosis unit and diafiltration unit. This is especially hard to model using Aspen. Alshehri et. Al used a USER 2 model which was liked to a user-supplied Fortran subroutine. Modelling a membrane separator using aspen will require inputs using an excel spreadsheet. These inputs include the number of components in the feed stream, the feed molar flow rate of each component, and the feed temperature and pressure, as well as membrane design parameters. Parameters such as membrane area can be modified to optimize the retentate purity. 
 
