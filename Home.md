@@ -1,2 +1,3 @@
-Welcome to the 485Design-Project wiki!
-![go to planning report] (https://github.com/ssp22/485Design-Project/wiki/Planning-report)
+We're Making Non-Alcoholic Beer!
+
+[go to planning report](https://github.com/ssp22/485Design-Project/wiki/Planning-report)
