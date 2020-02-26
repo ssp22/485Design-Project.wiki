@@ -15,35 +15,22 @@ Our process has no reactor, however it has a membrane osmosis unit and diafiltra
 
 Alternatively, since we do not really know how to create Fortran subroutines, a Python program can be used to simulate the separation using basic principles of membrane distillation. We can use results from the Python model to model inlet and outlet flow rates and compositions that are input to a perfect separator block within Aspen. 
 
-# Initial cost estimate for alcoholic beer
+# Initial cost estimate for process
+
+The total raw material cost of beer can be estimated as: <br>
+(cost of raw materials - cost of products) <br>
+
+ = Cost of beer + cost of water - cost of non-alcoholic beer <br>
+ = (Cost of beer - cost of non-alcoholic beer) + cost of water  <br>
+
+From an online source we obtained a breakdown cost of beer that included all costs of packaging, distribution, marketing to get a complete raw material cost estimate: 
 https://www.huffpost.com/entry/craft-beer-expensive-cost_n_5670015
-Item	Cost in $/128 fl. oz
-Raw materials	1.31
-labor	.15
-Excise taxes	0.62
-Shipping	0.67
-Distribution	2.73
-Packaging	1.50
-total	$6.98/fl oz
 
+![image](https://user-images.githubusercontent.com/45275520/75318648-bc069580-581f-11ea-975b-bcb3ff61be40.png)
 
-Initial manufacturing cost estimate for non-alcoholic beer
-Item	Cost in $/128 fl. oz
-Raw materials	1.31
-labor	.15
-Excise taxes	0.00
-Shipping	0.67
-Distribution	2.73
-Packaging	1.50
-total	$6.36/fl oz
+This provides a total difference of $0.62/128 fl.oz of beer. However, a more accurate estimate can be provided through state by state excise duties
 
+![image](https://user-images.githubusercontent.com/45275520/75318843-3e8f5500-5820-11ea-9382-092f6d02411e.png)
 
-This provides a total difference of $0.62/128 fl.oz of beer however a more accurate estimate can be provided through state by state excise duties
-State	Excise duties ($/gal)
-Alabama	1.05
-Georgia	1.01
-California	0.20
-Texas	0.20
-Florida	0.48
+This however does not account for capital costs, which will significantly bring down the profit margin
 
-Since this is probably an internal process, raw material costs will not provide the best profit estimate for the dealcoholization of beer. 
