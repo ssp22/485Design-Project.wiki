@@ -65,7 +65,7 @@ This, however, does not account for capital costs, which will significantly brin
 
 [1] https://web.wpi.edu/Pubs/E-project/Available/E-project-042219-161319/unrestricted/MQP_Paper.pdf <br>
 [2] https://www.sciencedirect.com/science/article/pii/S0963996915301071 <br>
-[3] Seader, J. D., & Henley, E. J. (2010). Separation process principles. Chichester: John Wiley.
+[3] Seader, J. D., & Henley, E. J. (2010). Separation process principles. Chichester: John Wiley.  
 [4] "Don’t Gamble with Physical Properties for simulations" <br>
 [5] https://www.sciencedirect.com/science/article/pii/S0376738812004255 <br>
 [6] ALshrhri et al (shown in code tab) <br>
