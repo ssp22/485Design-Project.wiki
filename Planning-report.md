@@ -10,12 +10,17 @@ Our process has no reactor. However, it has a membrane osmosis unit and diafiltr
 
 Alternatively, since we do not really know how to create Fortran subroutines, a Python program can be used to simulate the separation using basic principles of membrane distillation. We can use results from the Python model to model inlet and outlet flow rates and compositions that are input to a perfect separator block within Aspen. 
 
-##Reverse Osmosis
+## Reverse Osmosis
 
-Reverse Osmosis is the process of transporting solvent through a membrane from a high concentration solutes to that of a lower concentration. This is achieved by applying a pressure on feed greater than the sum of the osmotic pressure and pressure of the permeate. Below is an illustration of reverse osmosis[3].
+Reverse Osmosis is the process of transporting solvent through a membrane from a higher concentration of solutes to that of a lower concentration. This is achieved by applying a pressure on feed greater than the sum of the osmotic pressure and pressure of the permeate. Below is an illustration of reverse osmosis[3].
 
 ![image](https://user-images.githubusercontent.com/59621282/75416488-406e1c80-58e3-11ea-993b-5e539a9acc63.png)
 
+In our scenario, water and ethanol will be permeable through the membrane, making up the permeate. Other components of beer will remain in the retentate and be recycled back into the beer tank. To determine the degree of separation attainable, rates of mass transport must be calculated. For water, the rate of mass transport is
+
+\begin{equation}
+N_(H_2O) = P_(M_(H_2O))/l_(M) * (\delta P - \delta \pi)
+\end{equation}
 
 # Thermodynamic method <br>
 
