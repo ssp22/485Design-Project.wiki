@@ -10,17 +10,27 @@ Our process has no reactor. However, it has a membrane osmosis unit and diafiltr
 
 Alternatively, since we do not really know how to create Fortran subroutines, a Python program can be used to simulate the separation using basic principles of membrane distillation. We can use results from the Python model to model inlet and outlet flow rates and compositions that are input to a perfect separator block within Aspen. 
 
-## Reverse Osmosis
+### Reverse Osmosis
 
 Reverse Osmosis is the process of transporting solvent through a membrane from a higher concentration of solutes to that of a lower concentration. This is achieved by applying a pressure on feed greater than the sum of the osmotic pressure and pressure of the permeate. Below is an illustration of reverse osmosis[3].
 
 ![image](https://user-images.githubusercontent.com/59621282/75416488-406e1c80-58e3-11ea-993b-5e539a9acc63.png)
 
-In our scenario, water and ethanol will be permeable through the membrane, making up the permeate. Other components of beer will remain in the retentate and be recycled back into the beer tank. To determine the degree of separation attainable, rates of mass transport must be calculated. For water, the rate of mass transport is
+In our scenario, water and ethanol will be permeable through the membrane, making up the permeate. Other components of beer will remain in the retentate and be recycled back into the beer tank. To determine the degree of separation attainable, rates of mass transport must be calculated. For water, the rate of mass transport[3] is
 
-\begin{equation}
-N_(H_2O) = P_(M_(H_2O))/l_(M) * (\delta P - \delta \pi)
-\end{equation}
+![image](https://user-images.githubusercontent.com/59621282/75420267-8aa7cb80-58ec-11ea-92b5-1dd13e98887e.png)
+
+where delta P = P_feed - P_permeate, and delta pi = pi_feed - pi_permeate. The osmotic pressure of each side of the membrane is determined by 
+
+![image](https://user-images.githubusercontent.com/59621282/75418578-b3c65d00-58e8-11ea-920b-3d87af34176a.png)
+
+For the flux of solutes(eg. ethanol), the following equation[3] is 
+
+![image](https://user-images.githubusercontent.com/59621282/75419644-26383c80-58eb-11ea-9e5f-e00f26e1a656.png)
+
+where K is the solute solubility through the membrane and D is the diffusion through the membrane. For simplicity, we are going to neglect resistances in the fluid boundary layers and denote c(s) as the concentration of solute on the **feed side** and concentration of solute on the **permeate side**. Below depicts the concentration profiles for solute transport through the membrane if resistances in fluid boundary layers are not negligible[3]. 
+
+![image](https://user-images.githubusercontent.com/59621282/75420508-01dd5f80-58ed-11ea-8897-c4b021ac3e3a.png)
 
 # Thermodynamic method <br>
 
