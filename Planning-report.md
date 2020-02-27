@@ -2,7 +2,7 @@
 Non-alcoholic(NA) beer can be produced from beer using membrane reverse osmosis (RO). NA beer has the advantage of being free from state excise duties. First, the beer goes through a pre-concentration step to reduce the volume of the feed beer where the beer is passed through membrane modules. Then, there is a diafiltration step where the alcohol is washed out, further reducing the alcohol content in the beer. The beer can also be adjusted further by adding water to achieve the desired alcohol content. In this paper, we will examine ways to simulate the process using HYSYS software, such as ASPEN, and use design heuristics to determine the appropriate equipment. With the information attained, an economic analysis will be used to estimate design costs. 
 
 # Block flow diagram
-![image](https://user-images.githubusercontent.com/45275520/75319938-70092000-5822-11ea-98e5-2e5467eab5c4.png)
+![image](BFD.PNG)
 
 # ASPEN Plan
 
