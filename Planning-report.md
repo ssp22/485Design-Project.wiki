@@ -32,7 +32,7 @@ From an online source, we obtained a breakdown cost of beer that included all co
 
 This provides a total difference of $0.62/128 fl.oz of beer. However, a more accurate estimate can be provided through state by state excise duties
 
-![image](https://user-images.githubusercontent.com/45275520/75318843-3e8f5500-5820-11ea-9382-092f6d02411e.png)
+![image](https://user-images.githubusercontent.com/59622935/75407004-ccbe1680-58c6-11ea-90d5-ac8a9c906163.png)
 
 
 This, however, does not account for capital costs, which will significantly bring down the profit margin.
