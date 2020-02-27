@@ -6,7 +6,7 @@ Non-alcoholic(NA) beer can be produced from beer using reverse osmosis (RO), a m
 
 # ASPEN Plan
 
-Our process has no reactor. However, it has a membrane osmosis unit and diafiltration unit. This is especially hard to model using Aspen. Alshehri et. Al [5] used a USER 2 model which was linked to a user-supplied Fortran subroutine. Modeling a membrane separator using Aspen will require inputs using an excel spreadsheet. These inputs include the number of components in the feed stream, the feed molar flow rate of each component, and the feed temperature and pressure, as well as membrane design parameters. Parameters such as membrane area can be modified to optimize the retentate purity. 
+Our process has no reactor. However, it has a membrane osmosis unit and diafiltration unit, both of which are especially hard to model using Aspen. Alshehri et. Al [5] used a USER 2 model, which was linked to a user-supplied Fortran subroutine. Modeling a membrane separator using Aspen will require inputs using an excel spreadsheet. These inputs include the number of components in the feed stream, the feed molar flow rate of each component, and the feed temperature and pressure, as well as membrane design parameters. Parameters such as membrane area can be modified to optimize the retentate purity. 
 
 Alternatively, since we do not really know how to create Fortran subroutines, a Python program can be used to simulate the separation using basic principles of membrane distillation. We can use results from the Python model to model inlet and outlet flow rates and compositions that are input to a perfect separator block within Aspen. 
 
