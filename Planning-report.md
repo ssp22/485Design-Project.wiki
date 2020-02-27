@@ -52,11 +52,11 @@ The total raw material cost of beer can be estimated as: <br>
 
 From an online source, we obtained a breakdown cost of beer that included all costs of packaging, distribution, marketing to get a complete raw material cost estimate: [7]
 
-![image](https://user-images.githubusercontent.com/45275520/75318648-bc069580-581f-11ea-975b-bcb3ff61be40.png)
+![image](https://user-images.githubusercontent.com/59621282/75422162-d0669300-58f0-11ea-818a-8e8f262a3613.png)
 
 This provides a total difference of $0.62/128 fl.oz of beer. However, a more accurate estimate can be provided through state by state excise duties
 
-![image](https://user-images.githubusercontent.com/59622935/75407004-ccbe1680-58c6-11ea-90d5-ac8a9c906163.png)
+![image](https://user-images.githubusercontent.com/59621282/75422144-c349a400-58f0-11ea-9263-877956646eb1.png)
 
 
 This, however, does not account for capital costs, which will significantly bring down the profit margin.
