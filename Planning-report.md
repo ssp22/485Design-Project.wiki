@@ -6,9 +6,9 @@ Non-alcoholic beer can be produced from beer using Membrane reverse osmosis (RO)
 
 # Process method <br>
 
-According to several sources, modeling the de-alcoholization of beer is especially tricky using HYSYS software. The analytical methods used in papers that we have found include [1]
-	• Wilson-2 (adjusted by Iglesias et. Al) [1]
-	• UNIQUAC [2]
+According to several sources, modeling the de-alcoholization of beer is especially tricky using HYSYS software. The analytical methods used in papers that we have found include:<br>
+	• Wilson-2 (adjusted by Iglesias et. Al) [1]<br>
+	• UNIQUAC [2]<br>
 From the flowchart used in fig 1 of the aspen user manual "Don’t Gamble with Physical Properties for simulations", [3]we determined that most components used in our system (alcohol/water) were polar components. Ethanol is a weak electrolyte, however beer overall contains sodium - a strong electrolyte. Further separation of these components could be achieved using a distillation process to remove excess ethanol from the process. We decided to use an NRTL method to model our beer separation process
 We leaned towards using UNIQUAC because it is a variant of the Wilson method that takes into account partial miscibility and differently sized particles. [4]
 
