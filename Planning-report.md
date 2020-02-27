@@ -22,11 +22,11 @@ In our scenario, water and ethanol will be permeable through the membrane, makin
 
 where delta P = P_feed - P_permeate, and delta pi = pi_feed - pi_permeate. The osmotic pressure of each side of the membrane is determined by 
 
-![image](https://user-images.githubusercontent.com/59621282/75418578-b3c65d00-58e8-11ea-920b-3d87af34176a.png)
+![image](https://user-images.githubusercontent.com/59621282/75420873-d73fd680-58ed-11ea-9af3-b542aa2f7dfd.png)
 
-For the flux of solutes(eg. ethanol), the following equation[3] is 
+For the flux of solutes(e.g. ethanol), the following equation[3] is 
 
-![image](https://user-images.githubusercontent.com/59621282/75419644-26383c80-58eb-11ea-9e5f-e00f26e1a656.png)
+![image](https://user-images.githubusercontent.com/59621282/75420894-ed4d9700-58ed-11ea-9a04-a5cff3d93b50.png)
 
 where K is the solute solubility through the membrane and D is the diffusion through the membrane. For simplicity, we are going to neglect resistances in the fluid boundary layers and denote c(s) as the concentration of solute on the **feed side** and concentration of solute on the **permeate side**. Below depicts the concentration profiles for solute transport through the membrane if resistances in fluid boundary layers are not negligible[3]. 
 
