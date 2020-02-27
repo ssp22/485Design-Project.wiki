@@ -20,9 +20,11 @@ In our scenario, water and ethanol will be permeable through the membrane, makin
 
 ![image](https://user-images.githubusercontent.com/59621282/75420267-8aa7cb80-58ec-11ea-92b5-1dd13e98887e.png)
 
-where delta P = P_feed - P_permeate, and delta pi = pi_feed - pi_permeate. The osmotic pressure of each side of the membrane is determined by 
+where P_M = permeance, l_m = thickness of membrane, delta P = P_feed - P_permeate, and delta pi = pi_feed - pi_permeate. The osmotic pressure of each side of the membrane is determined by 
 
 ![image](https://user-images.githubusercontent.com/59621282/75420943-06564800-58ee-11ea-91c9-02c1a698aec9.png)
+
+where v = specific volume of the liquid, x = mole fraction, gamma = activity coefficient, R = gas constant, and T = temperature. 
 
 For the flux of solutes(e.g. ethanol), the following equation[3] is 
 
