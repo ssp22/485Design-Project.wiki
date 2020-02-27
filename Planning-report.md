@@ -22,7 +22,7 @@ In our scenario, water and ethanol will be permeable through the membrane, makin
 
 where delta P = P_feed - P_permeate, and delta pi = pi_feed - pi_permeate. The osmotic pressure of each side of the membrane is determined by 
 
-![image](https://user-images.githubusercontent.com/59621282/75420873-d73fd680-58ed-11ea-9af3-b542aa2f7dfd.png)
+![image](https://user-images.githubusercontent.com/59621282/75420943-06564800-58ee-11ea-91c9-02c1a698aec9.png)
 
 For the flux of solutes(e.g. ethanol), the following equation[3] is 
 
