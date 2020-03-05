@@ -8,9 +8,12 @@ Our process cannot be modeled in ASPEN. We modeled it through python. The code i
 Ethanol Concentration profile of Beer in the Vessel over Time
 
 **Equipment Summary:**  
-V-101:   
-Volume of beer vessel = minimum volume of tank  
-Actual volume determined through heuristic  
+V-101: 
+Horizontal  
+Carbon Steel    
+Volume of beer vessel = 4.764 m^3  
+L = 3.74 m  
+D = 2 m  
 
 P-101:  
 Centrifugal/electric drive  
