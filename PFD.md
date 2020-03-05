@@ -24,7 +24,7 @@ Discharge pressure 40 bar
 Pump Flow rate:   
 
 V-102:  
-Membrane Operating Area = 5000cm2   
+Membrane Operating Area = 1540000cm2   
 
 P-102:  
 Centrifugal/electric drive  
@@ -35,7 +35,7 @@ Discharge pressure = 40 bar
 Pump Flow rate:  
 
 V-103:  
-Membrane Operating Area = 5000cm2  
+Membrane Operating Area = 1540000cm2  
 
 Screenshot of simulation:
 
