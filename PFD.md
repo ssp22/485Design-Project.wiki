@@ -12,8 +12,8 @@ V-101:
 Horizontal  
 Carbon Steel    
 Volume of beer vessel = 4.764 m^3  
-L = 3.74 m  
-D = 2 m  
+L = 2.70 m  
+D = 1.5 m  
 
 P-101:  
 Centrifugal/electric drive  
