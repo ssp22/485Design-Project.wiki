@@ -20,7 +20,7 @@ Centrifugal/electric drive
 Carbon Steel  
 Power required = 65.61 kW  
 85% efficient  
-Discharge pressure 40 bar    
+Discharge Pressure = 41 bar    
 
 V-102:  
 Membrane Operating Area = 1540000cm2   
@@ -30,7 +30,7 @@ Centrifugal/electric drive
 Carbon Steel   
 Power required = 65.61 kW  
 85% efficient  
-Discharge pressure = 40 bar    
+Discharge Pressure = 41 bar    
 
 V-103:  
 Membrane Operating Area = 1540000cm2  
