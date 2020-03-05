@@ -18,7 +18,8 @@ D = 2 m
 P-101:  
 Centrifugal/electric drive  
 Carbon Steel  
-Power required = 0.497 kW  
+Power required = 65.61 kW  
+85% efficient  
 Discharge pressure 40 bar  
 Pump Flow rate:   
 
@@ -28,7 +29,8 @@ Membrane Operating Area = 5000cm2
 P-102:  
 Centrifugal/electric drive  
 Carbon Steel   
-Power required = 0.497 kW  
+Power required = 65.61 kW  
+85% efficient  
 Discharge pressure = 40 bar   
 Pump Flow rate:  
 
