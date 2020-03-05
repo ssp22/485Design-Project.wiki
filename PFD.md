@@ -8,7 +8,7 @@ Our process cannot be modeled in ASPEN. We modeled it through python. The code i
 Ethanol Concentration profile of Beer in the Vessel over Time
 
 **Equipment Summary:**  
-V-101: 
+V-101:  
 Horizontal  
 Carbon Steel    
 Volume of beer vessel = 4.764 m^3  
