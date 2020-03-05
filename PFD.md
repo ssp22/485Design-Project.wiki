@@ -38,5 +38,5 @@ Membrane Operating Area = 5000cm2
 Screenshot of simulation:
 
 - Pump power   
-![image](https://user-images.githubusercontent.com/45275520/75940507-1e741d00-5e42-11ea-9af3-f61c5546efb2.png)   
+![image](https://user-images.githubusercontent.com/59622935/75956056-f4cfeb80-5e6b-11ea-86c7-2491269a02cc.png)   
 Pump Power Estimate
