@@ -40,3 +40,5 @@ Screenshot of simulation:
 - Pump power   
 ![image](https://user-images.githubusercontent.com/59622935/75956056-f4cfeb80-5e6b-11ea-86c7-2491269a02cc.png)   
 Pump Power Estimate
+
+[Python Code](https://github.com/ssp22/485Design-Project/blob/master/initial_mass_balance_optimization2.ipynb)
