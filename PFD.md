@@ -4,7 +4,7 @@
 **Stream Table:**  
 Our process cannot be modeled in ASPEN. We modeled it through python. The code is attached in the repository if interested. In addition, a stream table is not applicable to our problem. Our process is a semi-batch process. This means our stream compositions vary with time. Thus, our guidelines, defined by Professor Chad, is to develop a concentration profile of ethanol in the beer vessel over time. Below is the figure. 
 
-![image](https://user-images.githubusercontent.com/59622935/75956456-ce5e8000-5e6c-11ea-86fe-2f866dc40819.png)    
+![image](https://user-images.githubusercontent.com/59621282/75956893-b76c5d80-5e6d-11ea-86e1-4876e4499b80.png)      
 Ethanol Concentration profile of Beer in the Vessel over Time
 
 **Equipment Summary:**  
