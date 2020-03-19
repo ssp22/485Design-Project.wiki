@@ -51,3 +51,16 @@ Figure A.9. Mass flow rate of stream 9, simulated based on production of 69,994 
 
 ## Appendix C: CAPCOST spreadsheet showing equipment summary
 
+[CAPCOST (66973.1 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(66973.1375%20BPY).xls)
+
+[CAPCOST (69994.7 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(69994.7462%20BPY).xls)
+
+[CAPCOST (74994.0 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(74993.97879%20BPY).xls)
+
+[CAPCOST (79992.8 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(79992.78393%20BPY).xls)
+
+[CAPCOST (82989.4 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(82989.44428%20BPY).xls)
+
+[CAPCOST (85903.9 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(85903.97625%20BPY).xls)
+
+[CAPCOST (89976.8 BPY)](https://github.com/ssp22/485Design-Project/blob/master/Cost%20Analysis/485%20design%20CAPCOST%20(89976.8006%20BPY).xls)
