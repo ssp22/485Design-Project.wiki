@@ -4,9 +4,9 @@
 
 The Python codes are available below:
 
-[Optimization](Python%20%2B%20Derivations/optimization_final_version.ipynb)
+[Optimization](https://github.com/ssp22/485Design-Project/blob/master/Python%20%2B%20Derivations/optimization_final_version.ipynb)
 
-[Independent codes for plotting and data output](Python%20%2B%20Derivations/mass_balance.ipynb)
+[Independent codes for plotting and data output](https://github.com/ssp22/485Design-Project/blob/master/Python%20%2B%20Derivations/mass_balance.ipynb)
 
 Figure A.1-9 are example outputs for several time-dependent variables.
 
