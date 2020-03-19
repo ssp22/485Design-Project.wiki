@@ -1,0 +1,45 @@
+# Appendix
+
+## Appendix A: Python simulation with optimization
+
+![image](https://user-images.githubusercontent.com/59622935/77036683-e9e98080-696c-11ea-91e2-6715ac8ad813.png)
+
+Figure A.1. Mass fraction of ethanol in stream 4, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77036878-55cbe900-696d-11ea-92af-841bf2ebf656.png)
+
+Figure A.2. Mass fraction of ethanol in stream 5, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77036916-6714f580-696d-11ea-94e5-605b41edf85b.png)
+
+Figure A.3. Mass fraction of ethanol in stream 8, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77036964-75fba800-696d-11ea-8842-6e25d4b8f9d3.png)
+
+Figure A.4. Mass fraction of ethanol in stream 9, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77036988-83b12d80-696d-11ea-9486-fd4501b67614.png)
+
+Figure A.5. Mass flow rate of stream 1, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77037018-9297e000-696d-11ea-8bcc-3237176a8004.png)
+
+Figure A.6. Mass flow rate of stream 4, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77037045-a3e0ec80-696d-11ea-9640-c26a139102cc.png)
+
+Figure A.7. Mass flow rate of stream 8, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77037062-b2c79f00-696d-11ea-813e-3d879725b34a.png)
+
+Figure A.8. Mass flow rate of stream 5, simulated based on production of 69,994 BPY.
+
+![image](https://user-images.githubusercontent.com/59622935/77037087-c115bb00-696d-11ea-910a-38c06b756f9f.png)
+
+Figure A.9. Mass flow rate of stream 9, simulated based on production of 69,994 BPY.
+
+## Appendix B: Stream tables excel sheet
+
+
+## Appendix C: CAPCOST spreadsheet showing equipment summary
+
