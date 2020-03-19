@@ -2,6 +2,10 @@
 
 ## Appendix A: Python simulation with optimization
 
+The Python codes are available below:
+
+![Independent codes for plotting and data output](Python + Derivations/mass_balance.ipynb)
+
 ![image](https://user-images.githubusercontent.com/59622935/77036683-e9e98080-696c-11ea-91e2-6715ac8ad813.png)
 
 Figure A.1. Mass fraction of ethanol in stream 4, simulated based on production of 69,994 BPY.
