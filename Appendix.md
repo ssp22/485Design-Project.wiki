@@ -4,7 +4,11 @@
 
 The Python codes are available below:
 
-![Independent codes for plotting and data output](Python%20%2B%20Derivations/mass_balance.ipynb)
+[Optimization](Python%20%2B%20Derivations/optimization_final_version.ipynb)
+
+[Independent codes for plotting and data output](Python%20%2B%20Derivations/mass_balance.ipynb)
+
+Figure A.1-9 are example outputs for several time-dependent variables.
 
 ![image](https://user-images.githubusercontent.com/59622935/77036683-e9e98080-696c-11ea-91e2-6715ac8ad813.png)
 
