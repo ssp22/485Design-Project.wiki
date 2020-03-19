@@ -48,6 +48,7 @@ Figure A.9. Mass flow rate of stream 9, simulated based on production of 69,994 
 
 ## Appendix B: Stream tables excel sheet
 
+[Stream tables](https://github.com/ssp22/485Design-Project/blob/master/Equipment%20Size%2C%20Stream%20Tables%2C%20Solutes%20Info/stream%20table%20NABEER.xlsx)
 
 ## Appendix C: CAPCOST spreadsheet showing equipment summary
 
